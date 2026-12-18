@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#bebec1;--inset:7.6cqw;--ease:cubic-bezier(.2,.66,.26,1)}
+html,body{margin:0;background:black;color:white;width:100%;height:100%;overflow:hidden;cursor:none;user-select:none;-webkit-user-select:none}
+body{display:grid;place-items:center;font-family:"Helvetica Neue","Apple SD Gothic Neo","Noto Sans KR",sans-serif;text-rendering:optimizeLegibility}
+main{width:min(100vw,177.77778vh);aspect-ratio:16/9;position:relative;container-type:inline-size;overflow:hidden;isolation:isolate}
+section{position:absolute;inset:0;display:grid;place-items:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s .26s;overflow:hidden}
+section.active{visibility:visible;opacity:1;transition:opacity .46s ease .12s,visibility 0s}
+section>img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+h1,h2,p{margin:0;white-space:nowrap}
+h1,.copy{position:absolute;left:var(--inset);top:45.4%;transform:translateY(calc(-50% + .85cqw));transition:transform .66s var(--ease)}
+.active h1,.active .copy{transform:translateY(-50%)}
+h1{font-size:15.2cqw;line-height:1;font-weight:400;letter-spacing:-.035em;padding-bottom:1.1cqw}
+h2{font-size:5.94cqw;line-height:1.26;font-weight:600;letter-spacing:-.031em}
+p{font-size:3.79cqw;line-height:1.24;letter-spacing:-.024em;color:var(--muted);margin-bottom:2.45cqw;font-weight:400}
+.first h2{font-size:6.3cqw}
+.first .copy{top:46.8%}
+.gift>img{width:120%;height:120%;left:4%;top:-10%;mask-image:linear-gradient(90deg, transparent 0% 37%,black 50%)}
+.gift .copy{top:49%}.gift h2{font-size:5.58cqw}
+.question h2{font-size:7.57cqw;letter-spacing:-.03em;margin-bottom:2.1cqw}
+.reveal .copy{top:49%}
+.reveal .copy p{color:white;font-size:6.2cqw;letter-spacing:-.035em;font-weight:400;line-height:1;margin-bottom:2.1cqw}
+.reveal h2{font-size:4.57cqw;font-weight:600;line-height:1.34}
+.photos{position:absolute;right:4.9%;width:43%;height:82%;display:grid;grid-template-columns:1.58fr 1fr;gap:.64cqw;align-items:center}
+.photos img{width:100%;height:100%;object-fit:cover;min-height:0;min-width:0}
+.photos img:first-child{object-position:59% 52%}
+.photos img:last-child{height:56%;object-position:47% 80%}
+.qa h2{font-weight:500;letter-spacing:-.055em;line-height:1;font-size:13.4cqw}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

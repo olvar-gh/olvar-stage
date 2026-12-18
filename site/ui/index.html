@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="식물이 먼저 말을 건다면? Olvar 제품 발표를 다시 보고, 스파크스의 하루를 웹과 모바일에서 체험해 보세요.">
+  <title>Olvar Stage</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="image" href="media/orchid.webp">
+  <link rel="stylesheet" href="screen.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-mode="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="twig" viewBox="0 0 24 24"><path d="M12 22V2m0 15-8-7m8 2 8-8m-8 5L7 4" stroke-width="2.3"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.35"/><path d="M9 9a3 3 0 1 1 4.7 2.5c-1.5.9-1.7 1.2-1.7 2.1M12 17v.1"/></symbol>
+    <symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5m0 6h-5v5m-6 0v-5H4"/></symbol>
+    <symbol id="monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2.2"/><path d="M8 20.5h8m-4-3v3"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.6"/><path d="M11 18.8h2"/></symbol>
+    <symbol id="slides" viewBox="0 0 24 24"><path d="M3 4h18M5 4v11h14V4M12 15v4m-4 2 4-2 4 2"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M3.7 10a8.5 8.5 0 1 1 .5 6M3.7 4.6V10H9"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </svg>
+  <div id="app">
+    <nav aria-label="Olvar Stage" id="tools">
+      <button class="brand" data-action="home" aria-label="Olvar Stage 첫 화면" title="첫 화면">
+        <svg><use href="#twig"/></svg><span>Olvar Stage</span>
+      </button>
+      <div class="switch" role="group" aria-label="데모 화면">
+        <button data-action="web" aria-pressed="true"><svg><use href="#monitor"/></svg>웹</button>
+        <button data-action="mobile" aria-pressed="false"><svg><use href="#phone"/></svg>모바일</button>
+      </div>
+      <div class="pager">
+        <button data-action="previous" id="prev">이전</button><span id="place"></span><button data-action="next" id="next">다음</button>
+      </div>
+      <div class="utility">
+        <button data-action="reset" aria-label="데모 초기화" title="데모 초기화"><svg><use href="#refresh"/></svg></button>
+        <button data-action="help" aria-label="사용법" title="사용법"><svg><use href="#help"/></svg><span>사용법</span></button>
+        <button data-action="full" aria-label="전체 화면" title="전체 화면"><svg><use href="#full"/></svg></button>
+      </div>
+    </nav>
+    <main id="home">
+      <img class="flower" src="media/orchid.webp" alt="" fetchpriority="high">
+      <div class="intro">
+        <h1 lang="en">Olvar</h1>
+        <p class="question">식물이 먼저 말을 건다면?</p>
+        <div class="actions">
+          <button class="primary" data-action="demo">데모 체험하기</button>
+          <button class="secondary" data-action="show"><svg><use href="#slides"/></svg>발표 다시 보기</button>
+        </div>
+        <p class="sample">스파크스의 예시 데이터로 체험할 수 있어요.</p>
+      </div>
+    </main>
+    <div id="deck" hidden tabindex="-1" aria-label="Olvar 제품 발표"></div>
+    <div id="demo" hidden>
+      <div id="viewport"></div>
+      <div id="busy" role="status" hidden><span class="spinner"></span><span>스파크스를 불러오는 중</span></div>
+      <div id="failed" hidden><p>데모를 열지 못했습니다.</p><button data-action="reset">다시 열기</button><button data-action="home">첫 화면</button></div>
+    </div>
+    <button id="edge" title="발표 메뉴" aria-label="발표 메뉴" data-action="menu" hidden></button>
+    <span class="sr" role="status" id="announcement"></span>
+  </div>
+  <dialog id="instructions" aria-labelledby="guide-title">
+    <div class="heading"><h2 id="guide-title">Olvar Stage 사용법</h2><button data-action="dismiss" aria-label="닫기"><svg><use href="#close"/></svg></button></div>
+    <h3>스파크스와 대화하기</h3>
+    <p>예시 데이터로 식물의 하루를 따라가 보세요. 실제 센서나 계정에 영향을 주지 않습니다.</p>
+    <ol>
+      <li><b>Insight</b>를 열어 오후에 흙이 빨리 마른 이유를 살펴보세요.</li>
+      <li><b>Feeling great</b>에서 흙의 수분과 빛의 변화를 확인하세요.</li>
+      <li><b>모바일</b>로 전환한 뒤 <b>＋</b>를 누르고 <b>Watered</b>를 선택해 돌봄을 기록해 보세요.</li>
+    </ol>
+    <p class="minor">모바일은 같은 웹 앱을 휴대폰 너비로 보여 줍니다. 초기화하면 체험 중 입력한 내용을 지울 수 있습니다.</p>
+    <h3>발표 다시 보기</h3>
+    <p>사진이나 문장을 누르면 다음 장면으로 넘어갑니다. 화면 위쪽 가운데를 터치하거나 포인터를 위쪽 가장자리로 옮기면 발표 메뉴가 열립니다.</p>
+    <dl>
+      <div><dt>이전과 다음 장면</dt><dd>방향키 또는 Page Up / Down</dd></div>
+      <div><dt>시연 중 다음 장면</dt><dd>⌘ 또는 Ctrl + Enter</dd></div>
+      <div><dt>처음으로</dt><dd>Esc</dd></div>
+    </dl>
+    <button class="done" data-action="dismiss">확인</button>
+  </dialog>
+  <template id="slides-template"><!-- DECK --></template>
+</body>
+</html>

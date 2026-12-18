@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Olvar</title>
+<link rel="stylesheet" href="stage.css">
+</head>
+<body>
+<main aria-live="polite">
+  <section class="title active"><img src="media/orchid.png" alt=""><h1 lang="en">Olvar</h1></section>
+  <section><img src="media/lily.png" alt="잎이 처진 화분"><div class="copy">
+    <p>바쁜 연구실에서</p><h2>며칠 비운 사이<br>잎이 처졌습니다.</h2>
+  </div></section>
+  <section class="first"><img src="media/leaf.png" alt="잎 위의 물방울"><div class="copy">
+    <p>첫 화분을 키우며</p><h2>물을 줬는데,<br>잘한 걸까요?</h2>
+  </div></section>
+  <section class="gift"><img src="media/orchid.png" alt="하얀 난초"><div class="copy">
+    <p>선물 받은 난초</p><h2>이 난초도 오늘<br>물을 줘야 할까요?</h2>
+  </div></section>
+  <section class="question"><h2>식물이 먼저 말을 건다면?</h2></section>
+  <section class="reveal">
+    <div class="copy"><p lang="en">Olvar</p><h2>화분의 변화를<br>메시지로 전합니다.</h2></div>
+    <div class="photos">
+      <img src="media/sensor.jpg" alt="센서를 연결한 실제 화분">
+      <img src="media/gateway.jpg" alt="화분의 측정값을 전달하는 게이트웨이">
+    </div>
+  </section>
+  <!-- The native host places two separate interactive surfaces over the stage. -->
+  <section data-view="web"></section>
+  <section data-view="ios"></section>
+  <section class="qa"><h2 lang="en">Q&amp;A</h2></section>
+</main>
+<script src="stage.js"></script>
+</body>
+</html>

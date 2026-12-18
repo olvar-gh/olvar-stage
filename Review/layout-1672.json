@@ -1,0 +1,133 @@
+[
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "Olvar",
+        "w": 553,
+        "x": 127,
+        "px": "254.144px",
+        "weight": "400",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "바쁜 연구실에서",
+        "w": 629,
+        "x": 127,
+        "px": "63.3688px",
+        "weight": "400",
+        "fits": true
+      },
+      {
+        "text": "며칠 비운 사이\n잎이 처졌습니다.",
+        "w": 629,
+        "x": 127,
+        "px": "99.3168px",
+        "weight": "600",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "첫 화분을 키우며",
+        "w": 521,
+        "x": 127,
+        "px": "63.3688px",
+        "weight": "400",
+        "fits": true
+      },
+      {
+        "text": "물을 줬는데,\n잘한 걸까요?",
+        "w": 521,
+        "x": 127,
+        "px": "105.336px",
+        "weight": "600",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "선물 받은 난초",
+        "w": 640,
+        "x": 127,
+        "px": "63.3688px",
+        "weight": "400",
+        "fits": true
+      },
+      {
+        "text": "이 난초도 오늘\n물을 줘야 할까요?",
+        "w": 640,
+        "x": 127,
+        "px": "93.2976px",
+        "weight": "600",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "식물이 먼저 말을 건다면?",
+        "w": 1218,
+        "x": 227,
+        "px": "126.57px",
+        "weight": "600",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "Olvar",
+        "w": 548,
+        "x": 127,
+        "px": "103.664px",
+        "weight": "400",
+        "fits": true
+      },
+      {
+        "text": "화분의 변화를\n메시지로 전합니다.",
+        "w": 548,
+        "x": 127,
+        "px": "76.4104px",
+        "weight": "600",
+        "fits": true
+      },
+      {
+        "text": "",
+        "w": 719,
+        "x": 871,
+        "px": "16px",
+        "weight": "400",
+        "fits": true
+      }
+    ]
+  },
+  {
+    "loaded": true,
+    "text": [
+      {
+        "text": "Q&A",
+        "w": 428,
+        "x": 622,
+        "px": "224.048px",
+        "weight": "500",
+        "fits": true
+      }
+    ]
+  }
+]

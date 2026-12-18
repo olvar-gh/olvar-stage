@@ -1,0 +1,13 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.icns binary
+*.ico binary
+*.pdf binary
+*.ttf binary
+RehearsalWeb/** linguist-vendored -text
+Vendor/** linguist-vendored
+docs/print/** linguist-documentation
+Review/** linguist-documentation
